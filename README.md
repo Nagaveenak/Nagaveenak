@@ -1,4 +1,15 @@
-## Hi there 👋
+## 👋 Hi, I'm Veena
+
+- 🎓 Aspiring DevOps & Cloud Engineer  
+- 💻 Currently building expertise in Cloud & DevOps technologies  
+- 🚀 Working on projects to gain hands-on experience  
+
+## 🛠️ Tools & Technologies
+- **Cloud:** AWS  
+- **Containers & Orchestration:** Docker, Kubernetes  
+- **Infrastructure as Code:** Terraform  
+- **CI/CD:** Jenkins  
+- **OS:** Linux
 
 <!--
 **Nagaveenak/Nagaveenak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
